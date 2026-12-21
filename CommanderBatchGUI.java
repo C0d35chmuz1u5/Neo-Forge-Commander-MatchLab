@@ -120,13 +120,13 @@ public class CommanderBatchGUI extends JFrame {
     private final JButton reloadDecksButton = new JButton("↻  Commander-Decks neu laden");
 
     private final List<String> commanderDeckNames = new ArrayList<>();
-    private String preferredOwnDeck = "Indest";
-    private String preferredOpponentDeck = "Pyhrexia (Stocking) (10)";
+    private String preferredOwnDeck = "Select Deck";
+    private String preferredOpponentDeck = "Select Deck";
     private final JSpinner matchCountSpinner = new JSpinner(new SpinnerNumberModel(12, 1, 10000, 1));
     private final JSpinner timeoutSpinner = new JSpinner(new SpinnerNumberModel(900, 1, 86400, 30));
-    private final JTextField ownAiField = new JTextField("Decktesting AI Player");
+    private final JTextField ownAiField = new JTextField("Decktesting AI");
     private final JSpinner workerSpinner = new JSpinner(new SpinnerNumberModel(12, 1, 256, 1));
-    private final JTextField opponentAiField = new JTextField("Phyrexia Opponent AI");
+    private final JTextField opponentAiField = new JTextField("Opponent AI");
 
     private final JButton browseButton = new JButton("Durchsuchen…");
     private final JButton validateButton = new JButton("Installation prüfen");
