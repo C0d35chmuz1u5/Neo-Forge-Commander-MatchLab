@@ -1,24 +1,38 @@
-# Compiled class file
+# Java compiled files
 *.class
-
-# Log file
 *.log
 
-# BlueJ files
-*.ctxt
+# Build output
+/build/
+/out/
+/target/
 
-# Mobile Tools for Java (J2ME)
-.mtj.tmp/
+# Local NeoForge installation
+/app/
+/res/
+/datos/
+/test-results/
 
-# Package Files #
-*.jar
-*.war
-*.nar
-*.ear
-*.zip
-*.tar.gz
-*.rar
+# NeoForge executables
+/NeoForge.exe
+/Forge.exe
 
-# virtual machine crash logs, see http://www.java.com/en/download/help/error_hotspot.xml
-hs_err_pid*
-replay_pid*
+# Local diagnostic output
+CommanderBatch-compile.log
+CommanderBatch-deck-list.jsonl
+CommanderBatch-deck-list.log
+CommanderBatch-deck-list-stderr.log
+CommanderBatch-GUI-stderr.log
+CommanderBatchGUI-startup.log
+
+# IDE files
+.idea/
+.vscode/
+.project
+.classpath
+
+# Temporary files
+*.tmp
+*.bak
+.DS_Store
+Thumbs.db
