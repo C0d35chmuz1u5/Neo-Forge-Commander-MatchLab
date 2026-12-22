@@ -161,3 +161,5 @@ The CSV summary includes:
 - Number of turns
 - Number of AI decisions
 - Match execution
+
+See [Drive]:\Users\[User]\AppData\Roaming\CommanderBatchGUI\settings.properties for saved configurations.
